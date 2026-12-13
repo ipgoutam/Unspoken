@@ -1,0 +1,22 @@
+:root,
+[data-theme='light'] {
+  --bg-page: #F8F7F2;
+  --bg-surface: #FFFFFF;
+  --bg-selected: #EEF1EC;
+  --text-primary: #28332E;
+  --text-secondary: #777D76;
+  --action-primary: #344B3D;
+  --action-primary-text: #FFFFFF;
+  --border-subtle: #E8E5DD;
+}
+
+[data-theme='dark'] {
+  --bg-page: #171B18;
+  --bg-surface: #202722;
+  --bg-selected: #29332C;
+  --text-primary: #F2F4F0;
+  --text-secondary: #A5AEA6;
+  --action-primary: #A8B9AA;
+  --action-primary-text: #172019;
+  --border-subtle: #343D36;
+}
